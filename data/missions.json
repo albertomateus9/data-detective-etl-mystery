@@ -1,37 +1,41 @@
 {
   "code": "L-04",
-  "title": "Data Detective ETL Mystery",
-  "notice": "Educational project inspired by EETEPA Vilhena Alves. It is not an official institutional system and does not use real student data.",
+  "title": "Detetives de Dados: Mistério ETL",
+  "notice": "Projeto educacional inspirado na EETEPA Vilhena Alves. Não é sistema oficial institucional e não usa dados reais de estudantes.",
+  "dataPolicy": "Sem login, sem servidor, sem APIs externas e com dados salvos apenas no localStorage do navegador.",
   "missions": [
     {
-      "id": "collect",
-      "title": "Collect The Clues",
+      "id": "coleta",
+      "title": "Coletar as Pistas",
       "duration": 6,
       "points": 10,
-      "story": "A dashboard has wrong totals because clues arrived in mixed formats.",
-      "challenge": "Identify which fields are CSV-like and which are JSON-like.",
-      "hint": "Look for rows, keys, and repeated attributes.",
-      "deliverable": "Data source classification."
+      "story": "Um painel mostra totais errados porque as pistas chegaram em formatos misturados.",
+      "challenge": "Identificar quais campos parecem CSV e quais parecem JSON.",
+      "hint": "Procure linhas, chaves e atributos repetidos.",
+      "deliverable": "Classificação das fontes de dados.",
+      "criterion": "Pontue leitura correta de estrutura e justificativa simples."
     },
     {
-      "id": "clean",
-      "title": "Clean The Evidence",
+      "id": "limpeza",
+      "title": "Limpar as Evidências",
       "duration": 9,
       "points": 15,
-      "story": "Some rows have missing category, duplicate ID, and inconsistent status.",
-      "challenge": "Name three data quality problems and propose one fix for each.",
-      "hint": "Missing, duplicate, and inconsistent values are different problems.",
-      "deliverable": "Quality audit list."
+      "story": "Algumas linhas têm categoria ausente, ID duplicado e status inconsistente.",
+      "challenge": "Nomear três problemas de qualidade e propor uma correção para cada um.",
+      "hint": "Ausência, duplicidade e inconsistência são problemas diferentes.",
+      "deliverable": "Lista de auditoria de qualidade.",
+      "criterion": "Pontue diagnóstico, correção proposta e cuidado para não inventar dados."
     },
     {
-      "id": "story",
-      "title": "Reveal The Pattern",
+      "id": "padrao",
+      "title": "Revelar o Padrão",
       "duration": 8,
       "points": 20,
-      "story": "After cleaning, one category explains most incidents.",
-      "challenge": "Choose the most likely pattern and defend it using the clues.",
-      "hint": "A good data story connects count, context, and action.",
-      "deliverable": "Evidence report."
+      "story": "Depois da limpeza, uma categoria explica a maior parte dos incidentes.",
+      "challenge": "Escolher o padrão mais provável e defendê-lo com as pistas.",
+      "hint": "Uma boa narrativa conecta contagem, contexto e ação.",
+      "deliverable": "Relatório de evidências.",
+      "criterion": "Pontue conclusão baseada em dados e recomendação objetiva."
     }
   ]
 }
