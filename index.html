@@ -7,13 +7,14 @@
   <meta name="description" content="Jogo de Ciência de Dados em que equipes investigam pistas sintéticas, encontram inconsistências e exportam um relatório de evidências.">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="game game-detective layout-caseboard">
   <header class="app-header">
     <div class="brand">
       <span class="brand-mark">L-04</span>
       <div>
         <h1>Detetives de Dados: Mistério ETL</h1>
         <p>Resolva um caso limpando pistas escondidas em CSV e JSON.</p>
+        <p class="fantasy-line">Mural investigativo com pistas CSV/JSON, registros suspeitos e lupa de inconsistências.</p>
       </div>
     </div>
     <nav aria-label="Atalhos do professor">
@@ -27,15 +28,24 @@
     <section class="stage" id="missao">
       <div class="stage-toolbar">
         <div>
-          <span class="status-pill">Missão conduzida pelo professor</span>
+          <span class="status-pill">Caso de dados aberto</span>
           <h2 id="phaseTitle">Carregando missão</h2>
+          <p class="verb-line">Ação da turma: <strong>montar o laudo de dados</strong></p>
         </div>
         <div class="timer" aria-live="polite">
           <span id="timerValue">00:00</span>
           <small id="timerLabel">pronto</small>
         </div>
       </div>
-      <canvas id="gameCanvas" width="960" height="540" aria-label="Mapa visual da missão"></canvas>
+      <div class="arena-frame">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Mapa visual da missão"></canvas>
+        <div class="hud-strip" aria-label="HUD da missão">
+          <span>Pista em análise</span>
+          <span>Qualidade dos registros</span>
+          <span>Laudos aceitos</span>
+        </div>
+        <div id="phaseRail" class="phase-rail"></div>
+      </div>
       <div class="mission-card">
         <p id="phaseStory"></p>
         <h3>Desafio</h3>
@@ -46,6 +56,11 @@
         </details>
         <p class="deliverable"><strong>Evidência esperada:</strong> <span id="phaseDeliverable"></span></p>
         <p class="criterion"><strong>Critério de pontuação:</strong> <span id="phaseCriterion"></span></p>
+      </div>
+      <div class="mechanic-panel">
+        <strong>Mecânica da rodada</strong>
+        <p>A equipe prende pistas no mural, limpa inconsistências e defende uma conclusão baseada nos dados.</p>
+        <span>Laudo aceito</span>
       </div>
       <div class="controls">
         <button id="prevPhase" type="button">Fase anterior</button>

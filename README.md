@@ -12,7 +12,15 @@ Jogo de Ciência de Dados em que equipes investigam pistas sintéticas, encontra
 **Tempo sugerido:** 25 a 35 minutos  
 **Demonstração pública:** https://albertomateus9.github.io/data-detective-etl-mystery/
 
-Este projeto transforma uma aula técnica em uma missão guiada. O professor cria equipes fictícias, inicia o cronômetro, revela fases, pontua evidências e exporta relatório da aula.
+Este projeto transforma uma aula técnica em uma experiência de jogo educacional. A fantasia central é: Mural investigativo com pistas CSV/JSON, registros suspeitos e lupa de inconsistências.
+
+## Como Conduzir A Dinâmica
+
+- **Verbo de jogo:** montar o laudo de dados.
+- **Mecânica:** A equipe prende pistas no mural, limpa inconsistências e defende uma conclusão baseada nos dados.
+- **Papel da equipe:** Conduza como investigação: as equipes precisam explicar que evidência sustentou cada limpeza.
+- **Recompensa da rodada:** Laudo aceito.
+- **Registro final:** exporte o relatório para guardar pontuação, evidências e próximos passos.
 
 ## Roteiro Do Professor
 
